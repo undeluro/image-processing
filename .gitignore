@@ -15,3 +15,5 @@ wheels/
 *.bmp
 *.jpg
 *.png
+
+*.mat
